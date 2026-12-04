@@ -104,7 +104,7 @@ body {
   width: 100%;
   height: 100%;
   max-height: none;
-  padding: clamp(22px, 2.6vw, 44px);
+  padding: clamp(18px, 2.2vw, 40px);
   border-radius: var(--radius);
   background: linear-gradient(160deg, rgba(255,255,255,0.055), rgba(255,255,255,0.02));
   border: 1px solid var(--border);
@@ -135,7 +135,7 @@ body {
 .kicker {
   margin: 0 0 10px;
   font-family: var(--font-display);
-  font-size: clamp(14px, 1.15vw, 17px);
+  font-size: clamp(14px, 1.9vmin, 22px);
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -143,9 +143,9 @@ body {
 }
 
 .slide-head h2 {
-  margin: 0 0 clamp(16px, 1.9vw, 26px);
+  margin: 0 0 clamp(14px, 1.6vw, 22px);
   font-family: var(--font-display);
-  font-size: clamp(32px, 3.6vw, 54px);
+  font-size: clamp(32px, 3.6vw, 64px);
   line-height: 1.08;
   letter-spacing: -0.02em;
   color: #f5f9fc;
@@ -182,7 +182,7 @@ body {
   border-radius: 999px;
   background: rgba(46, 230, 197, 0.07);
   color: #c9f7ee;
-  font-size: 14px;
+  font-size: clamp(13px, 1.9vmin, 24px);
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -197,9 +197,9 @@ body {
 
 .cover-title {
   margin: clamp(18px, 2.4vw, 30px) 0 16px;
-  max-width: 1100px;
+  max-width: 1200px;
   font-family: var(--font-display);
-  font-size: clamp(40px, 5.4vw, 76px);
+  font-size: clamp(40px, 5.4vw, 86px);
   line-height: 1.02;
   letter-spacing: -0.035em;
   font-weight: 700;
@@ -215,7 +215,7 @@ body {
 .cover-subtitle {
   margin: 0 0 30px;
   font-family: var(--font-display);
-  font-size: clamp(20px, 1.9vw, 27px);
+  font-size: clamp(19px, 2.8vmin, 36px);
   color: var(--gold);
   font-weight: 600;
   letter-spacing: 0.01em;
@@ -237,20 +237,20 @@ body {
 }
 
 .meta-label {
-  font-size: 12px;
+  font-size: clamp(11px, 1.6vmin, 20px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .cover-meta strong {
-  font-size: clamp(17px, 1.4vw, 21px);
+  font-size: clamp(17px, 2.2vmin, 27px);
   font-weight: 500;
   color: #eaf2f8;
 }
 
 .cover-hint {
-  font-size: 14px;
+  font-size: clamp(13px, 1.8vmin, 22px);
   color: var(--muted);
 }
 
@@ -261,7 +261,7 @@ kbd {
   border: 1px solid rgba(255,255,255,0.16);
   background: rgba(255,255,255,0.06);
   font-family: var(--font-body);
-  font-size: 12px;
+  font-size: clamp(11px, 1.5vmin, 18px);
   color: #dbe8f2;
 }
 
@@ -309,7 +309,7 @@ kbd {
   position: relative;
   display: flex;
   flex-direction: column;
-  padding: clamp(20px, 1.8vw, 30px);
+  padding: clamp(18px, 1.6vw, 28px);
   border-radius: 18px;
   background: var(--panel);
   border: 1px solid var(--border);
@@ -326,7 +326,7 @@ kbd {
 .card h3 {
   margin: 0 0 14px;
   font-family: var(--font-display);
-  font-size: clamp(20px, 1.8vw, 28px);
+  font-size: clamp(21px, 3.3vmin, 40px);
   font-weight: 600;
   letter-spacing: -0.01em;
   color: #f2f8fc;
@@ -334,8 +334,8 @@ kbd {
 
 .card p {
   margin: 0;
-  font-size: clamp(16px, 1.45vw, 20px);
-  line-height: 1.55;
+  font-size: clamp(18px, 2.9vmin, 36px);
+  line-height: 1.5;
   color: var(--muted);
 }
 
@@ -345,14 +345,14 @@ kbd {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: clamp(9px, 0.9vw, 13px);
+  gap: clamp(10px, 1.2vmin, 18px);
 }
 
 .card li {
   position: relative;
-  padding-left: 22px;
-  font-size: clamp(16px, 1.45vw, 20.5px);
-  line-height: 1.5;
+  padding-left: 26px;
+  font-size: clamp(18px, 3vmin, 36px);
+  line-height: 1.42;
   color: #c6d5e2;
 }
 
@@ -361,8 +361,8 @@ kbd {
   position: absolute;
   left: 0;
   top: 0.6em;
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
   background: var(--teal);
   box-shadow: 0 0 10px rgba(46, 230, 197, 0.5);
@@ -373,15 +373,15 @@ kbd {
 .card-icon {
   display: grid;
   place-items: center;
-  width: 40px;
-  height: 40px;
+  width: clamp(38px, 4.4vmin, 60px);
+  height: clamp(38px, 4.4vmin, 60px);
   margin-bottom: 14px;
   border-radius: 12px;
   background: var(--teal-soft);
   border: 1px solid rgba(46, 230, 197, 0.25);
   color: var(--teal);
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: clamp(14px, 2vmin, 26px);
   font-weight: 700;
 }
 .card-gold .card-icon {
@@ -403,15 +403,15 @@ kbd {
   border-radius: 999px;
   border: 1px solid var(--border);
   background: rgba(255,255,255,0.04);
-  font-size: 13px;
+  font-size: clamp(13px, 2vmin, 26px);
   color: var(--muted);
   letter-spacing: 0.03em;
 }
 
 .slide-note {
-  margin: 12px 0 0;
-  padding-top: 14px;
-  font-size: clamp(14px, 1.15vw, 17px);
+  margin: 8px 0 0;
+  padding-top: 10px;
+  font-size: clamp(15px, 2.2vmin, 29px);
   color: var(--muted);
   border-top: 1px solid rgba(255,255,255,0.07);
 }
@@ -443,14 +443,14 @@ kbd {
   display: block;
   margin-bottom: 10px;
   font-family: var(--font-display);
-  font-size: clamp(17px, 1.45vw, 21px);
+  font-size: clamp(18px, 2.9vmin, 36px);
   font-weight: 600;
   color: var(--gold);
 }
 .theory-card p {
   margin: 0;
-  font-size: clamp(15px, 1.2vw, 18px);
-  line-height: 1.5;
+  font-size: clamp(17px, 2.6vmin, 32px);
+  line-height: 1.42;
   color: var(--muted);
 }
 
@@ -465,7 +465,7 @@ kbd {
   height: 100%;
   border-collapse: collapse;
   min-width: 760px;
-  font-size: clamp(14px, 1.15vw, 17px);
+  font-size: clamp(16px, 2.6vmin, 32px);
 }
 .summary-table th {
   padding: 15px 18px;
@@ -473,7 +473,7 @@ kbd {
   background: rgba(46, 230, 197, 0.1);
   color: var(--teal);
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: clamp(12px, 1.9vmin, 24px);
   letter-spacing: 0.1em;
   text-transform: uppercase;
   border-bottom: 1px solid var(--border);
@@ -507,7 +507,7 @@ kbd {
 }
 .conclusion-item span {
   font-family: var(--font-display);
-  font-size: 16px;
+  font-size: clamp(17px, 2.8vmin, 35px);
   font-weight: 700;
   color: var(--teal);
   opacity: 0.9;
@@ -515,8 +515,8 @@ kbd {
 }
 .conclusion-item p {
   margin: 0;
-  font-size: clamp(14px, 1.2vw, 18px);
-  line-height: 1.5;
+  font-size: clamp(17px, 2.7vmin, 34px);
+  line-height: 1.42;
   color: #c6d5e2;
 }
 
@@ -529,10 +529,10 @@ kbd {
 }
 .slide-close blockquote {
   margin: 0 0 30px;
-  max-width: 1100px;
+  max-width: 1200px;
   font-family: var(--font-display);
-  font-size: clamp(30px, 3.6vw, 52px);
-  line-height: 1.15;
+  font-size: clamp(30px, 5.2vmin, 70px);
+  line-height: 1.12;
   letter-spacing: -0.025em;
   font-weight: 600;
   color: #f5f9fc;
@@ -540,18 +540,18 @@ kbd {
 .close-thanks {
   margin: 0 0 10px;
   font-family: var(--font-display);
-  font-size: clamp(24px, 2.2vw, 34px);
+  font-size: clamp(22px, 3.4vmin, 44px);
   color: var(--gold);
   font-weight: 600;
 }
 .close-meta {
   margin: 0 0 24px;
-  font-size: clamp(14px, 1.2vw, 17px);
+  font-size: clamp(14px, 2.1vmin, 27px);
   color: var(--muted);
 }
 .close-declaration {
   margin: 0;
-  font-size: 12px;
+  font-size: clamp(11px, 1.7vmin, 21px);
   color: rgba(157, 176, 194, 0.65);
   font-style: italic;
 }
@@ -601,9 +601,33 @@ kbd {
   min-width: 70px;
   text-align: center;
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: clamp(12px, 1.8vmin, 20px);
   letter-spacing: 0.12em;
   color: var(--muted);
+}
+
+/* Short screens (laptops/projectors): keep the text big but safe from clipping */
+@media (max-height: 820px) {
+  .card h3 { font-size: clamp(20px, 3.1vmin, 34px); }
+  .card p { font-size: clamp(17px, 2.7vmin, 30px); }
+  .card li { font-size: clamp(17px, 2.8vmin, 31px); }
+  .theory-card span { font-size: clamp(17px, 2.7vmin, 30px); }
+  .theory-card p { font-size: clamp(16px, 2.4vmin, 27px); }
+  .summary-table { font-size: clamp(15px, 2.4vmin, 27px); }
+  .summary-table th { font-size: clamp(12px, 1.9vmin, 22px); }
+  .conclusion-item span { font-size: clamp(16px, 2.6vmin, 29px); }
+  .conclusion-item p { font-size: clamp(16px, 2.5vmin, 28px); }
+  .slide-note { font-size: clamp(14px, 2.1vmin, 24px); }
+  .pill { font-size: clamp(12px, 1.9vmin, 22px); }
+}
+
+/* Narrow laptops: slightly tighter so nothing is clipped */
+@media (max-width: 1100px) and (max-height: 820px) {
+  .card { padding: 16px; }
+  .card h3 { font-size: clamp(19px, 2.9vmin, 32px); }
+  .card p { font-size: clamp(16px, 2.55vmin, 28px); }
+  .card li { font-size: clamp(16px, 2.55vmin, 28px); }
+  .card ul { gap: 1vmin; }
 }
 
 /* Responsive */
