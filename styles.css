@@ -90,12 +90,12 @@ body {
   position: relative;
   z-index: 2;
   width: 100%;
-  max-width: 1280px;
+  max-width: none;
   height: 100vh;
   margin: 0 auto;
-  padding: clamp(20px, 3.2vw, 46px) clamp(18px, 3vw, 40px) clamp(76px, 8vh, 96px);
+  padding: clamp(10px, 1.1vw, 18px) clamp(10px, 1.4vw, 22px) clamp(62px, 8vh, 82px);
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
 }
 
@@ -103,8 +103,8 @@ body {
   display: none;
   width: 100%;
   height: 100%;
-  max-height: 760px;
-  padding: clamp(24px, 3.4vw, 54px);
+  max-height: none;
+  padding: clamp(22px, 2.6vw, 44px);
   border-radius: var(--radius);
   background: linear-gradient(160deg, rgba(255,255,255,0.055), rgba(255,255,255,0.02));
   border: 1px solid var(--border);
@@ -135,7 +135,7 @@ body {
 .kicker {
   margin: 0 0 10px;
   font-family: var(--font-display);
-  font-size: clamp(11px, 1vw, 13px);
+  font-size: clamp(14px, 1.15vw, 17px);
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -143,12 +143,23 @@ body {
 }
 
 .slide-head h2 {
-  margin: 0 0 clamp(18px, 2.2vw, 28px);
+  margin: 0 0 clamp(16px, 1.9vw, 26px);
   font-family: var(--font-display);
-  font-size: clamp(26px, 3.1vw, 42px);
+  font-size: clamp(32px, 3.6vw, 54px);
   line-height: 1.08;
   letter-spacing: -0.02em;
   color: #f5f9fc;
+}
+
+/* Make the content stretch to use the whole slide */
+.slide.is-active > .content-grid,
+.slide.is-active > .theory-grid,
+.slide.is-active > .conclusion-grid {
+  flex: 1 1 auto;
+  align-content: stretch;
+}
+.slide.is-active > .table-wrap {
+  flex: 1 1 auto;
 }
 
 /* Cover */
@@ -166,12 +177,12 @@ body {
   align-items: center;
   gap: 10px;
   width: fit-content;
-  padding: 8px 14px;
+  padding: 9px 16px;
   border: 1px solid rgba(46, 230, 197, 0.28);
   border-radius: 999px;
   background: rgba(46, 230, 197, 0.07);
   color: #c9f7ee;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -186,9 +197,9 @@ body {
 
 .cover-title {
   margin: clamp(18px, 2.4vw, 30px) 0 16px;
-  max-width: 980px;
+  max-width: 1100px;
   font-family: var(--font-display);
-  font-size: clamp(34px, 5vw, 66px);
+  font-size: clamp(40px, 5.4vw, 76px);
   line-height: 1.02;
   letter-spacing: -0.035em;
   font-weight: 700;
@@ -202,9 +213,9 @@ body {
 }
 
 .cover-subtitle {
-  margin: 0 0 26px;
+  margin: 0 0 30px;
   font-family: var(--font-display);
-  font-size: clamp(16px, 1.6vw, 21px);
+  font-size: clamp(20px, 1.9vw, 27px);
   color: var(--gold);
   font-weight: 600;
   letter-spacing: 0.01em;
@@ -215,42 +226,42 @@ body {
 .cover-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 18px 40px;
-  margin-bottom: 28px;
+  gap: 20px 48px;
+  margin-bottom: 30px;
 }
 
 .cover-meta div {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 5px;
 }
 
 .meta-label {
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--muted);
 }
 
 .cover-meta strong {
-  font-size: clamp(13px, 1.15vw, 15px);
+  font-size: clamp(17px, 1.4vw, 21px);
   font-weight: 500;
   color: #eaf2f8;
 }
 
 .cover-hint {
-  font-size: 12px;
+  font-size: 14px;
   color: var(--muted);
 }
 
 kbd {
   display: inline-block;
-  padding: 3px 8px;
+  padding: 4px 9px;
   border-radius: 7px;
   border: 1px solid rgba(255,255,255,0.16);
   background: rgba(255,255,255,0.06);
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: 12px;
   color: #dbe8f2;
 }
 
@@ -288,7 +299,7 @@ kbd {
 /* Grids */
 .content-grid {
   display: grid;
-  gap: clamp(12px, 1.4vw, 18px);
+  gap: clamp(14px, 1.5vw, 22px);
 }
 .content-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .content-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -296,7 +307,9 @@ kbd {
 /* Cards */
 .card {
   position: relative;
-  padding: clamp(14px, 1.5vw, 20px);
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 1.8vw, 30px);
   border-radius: 18px;
   background: var(--panel);
   border: 1px solid var(--border);
@@ -311,9 +324,9 @@ kbd {
 .card-gold { border-top: 2px solid var(--gold); }
 
 .card h3 {
-  margin: 0 0 10px;
+  margin: 0 0 14px;
   font-family: var(--font-display);
-  font-size: clamp(15px, 1.35vw, 18px);
+  font-size: clamp(20px, 1.8vw, 28px);
   font-weight: 600;
   letter-spacing: -0.01em;
   color: #f2f8fc;
@@ -321,7 +334,7 @@ kbd {
 
 .card p {
   margin: 0;
-  font-size: clamp(12px, 1.1vw, 14px);
+  font-size: clamp(16px, 1.45vw, 20px);
   line-height: 1.55;
   color: var(--muted);
 }
@@ -332,14 +345,14 @@ kbd {
   list-style: none;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: clamp(9px, 0.9vw, 13px);
 }
 
 .card li {
   position: relative;
-  padding-left: 16px;
-  font-size: clamp(11.5px, 1.05vw, 13.5px);
-  line-height: 1.45;
+  padding-left: 22px;
+  font-size: clamp(16px, 1.45vw, 20.5px);
+  line-height: 1.5;
   color: #c6d5e2;
 }
 
@@ -347,9 +360,9 @@ kbd {
   content: '';
   position: absolute;
   left: 0;
-  top: 0.55em;
-  width: 6px;
-  height: 6px;
+  top: 0.6em;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
   background: var(--teal);
   box-shadow: 0 0 10px rgba(46, 230, 197, 0.5);
@@ -360,15 +373,15 @@ kbd {
 .card-icon {
   display: grid;
   place-items: center;
-  width: 34px;
-  height: 34px;
-  margin-bottom: 12px;
-  border-radius: 11px;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
+  border-radius: 12px;
   background: var(--teal-soft);
   border: 1px solid rgba(46, 230, 197, 0.25);
   color: var(--teal);
   font-family: var(--font-display);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
 }
 .card-gold .card-icon {
@@ -381,24 +394,24 @@ kbd {
 .pill-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: auto;
+  gap: 12px;
+  margin-top: 20px;
   padding-top: 18px;
 }
 .pill {
-  padding: 7px 13px;
+  padding: 8px 15px;
   border-radius: 999px;
   border: 1px solid var(--border);
   background: rgba(255,255,255,0.04);
-  font-size: 11px;
+  font-size: 13px;
   color: var(--muted);
   letter-spacing: 0.03em;
 }
 
 .slide-note {
-  margin: auto 0 0;
-  padding-top: 16px;
-  font-size: clamp(11px, 1vw, 13px);
+  margin: 12px 0 0;
+  padding-top: 14px;
+  font-size: clamp(14px, 1.15vw, 17px);
   color: var(--muted);
   border-top: 1px solid rgba(255,255,255,0.07);
 }
@@ -407,32 +420,37 @@ kbd {
 .theory-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  gap: clamp(12px, 1.2vw, 18px);
   align-content: start;
 }
 .theory-card {
-  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(16px, 1.4vw, 24px);
   border-radius: 16px;
   background: var(--panel);
   border: 1px solid var(--border);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
+/* The seventh theory closes the second row so no cell is left empty */
+.theory-card:last-child { grid-column: span 2; }
 .theory-card:hover {
   transform: translateY(-3px);
   border-color: rgba(244, 201, 93, 0.3);
 }
 .theory-card span {
   display: block;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   font-family: var(--font-display);
-  font-size: clamp(13px, 1.15vw, 15px);
+  font-size: clamp(17px, 1.45vw, 21px);
   font-weight: 600;
   color: var(--gold);
 }
 .theory-card p {
   margin: 0;
-  font-size: clamp(11px, 0.98vw, 12.5px);
-  line-height: 1.45;
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.5;
   color: var(--muted);
 }
 
@@ -444,24 +462,25 @@ kbd {
 }
 .summary-table {
   width: 100%;
+  height: 100%;
   border-collapse: collapse;
-  min-width: 720px;
-  font-size: clamp(11px, 1vw, 13px);
+  min-width: 760px;
+  font-size: clamp(14px, 1.15vw, 17px);
 }
 .summary-table th {
-  padding: 13px 16px;
+  padding: 15px 18px;
   text-align: left;
   background: rgba(46, 230, 197, 0.1);
   color: var(--teal);
   font-family: var(--font-display);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   border-bottom: 1px solid var(--border);
 }
 .summary-table td {
-  padding: 14px 16px;
-  vertical-align: top;
+  padding: 16px 18px;
+  vertical-align: middle;
   line-height: 1.5;
   color: #c6d5e2;
   border-bottom: 1px solid rgba(255,255,255,0.06);
@@ -474,28 +493,29 @@ kbd {
 .conclusion-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: clamp(12px, 1.2vw, 18px);
   align-content: start;
 }
 .conclusion-item {
   display: flex;
-  gap: 14px;
-  padding: 16px;
+  align-items: center;
+  gap: 16px;
+  padding: clamp(16px, 1.4vw, 24px);
   border-radius: 16px;
   background: var(--panel);
   border: 1px solid var(--border);
 }
 .conclusion-item span {
   font-family: var(--font-display);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--teal);
   opacity: 0.9;
-  min-width: 26px;
+  min-width: 30px;
 }
 .conclusion-item p {
   margin: 0;
-  font-size: clamp(11.5px, 1.05vw, 13.5px);
+  font-size: clamp(14px, 1.2vw, 18px);
   line-height: 1.5;
   color: #c6d5e2;
 }
@@ -508,30 +528,30 @@ kbd {
     linear-gradient(150deg, rgba(255,255,255,0.055), rgba(255,255,255,0.015));
 }
 .slide-close blockquote {
-  margin: 0 0 26px;
-  max-width: 960px;
+  margin: 0 0 30px;
+  max-width: 1100px;
   font-family: var(--font-display);
-  font-size: clamp(24px, 3.2vw, 42px);
+  font-size: clamp(30px, 3.6vw, 52px);
   line-height: 1.15;
   letter-spacing: -0.025em;
   font-weight: 600;
   color: #f5f9fc;
 }
 .close-thanks {
-  margin: 0 0 8px;
+  margin: 0 0 10px;
   font-family: var(--font-display);
-  font-size: clamp(18px, 1.8vw, 24px);
+  font-size: clamp(24px, 2.2vw, 34px);
   color: var(--gold);
   font-weight: 600;
 }
 .close-meta {
-  margin: 0 0 22px;
-  font-size: clamp(12px, 1.1vw, 14px);
+  margin: 0 0 24px;
+  font-size: clamp(14px, 1.2vw, 17px);
   color: var(--muted);
 }
 .close-declaration {
   margin: 0;
-  font-size: 10.5px;
+  font-size: 12px;
   color: rgba(157, 176, 194, 0.65);
   font-style: italic;
 }
@@ -578,10 +598,10 @@ kbd {
 .control-btn-ghost:hover { background: rgba(255,255,255,0.06); color: #dbe8f2; }
 
 .slide-counter {
-  min-width: 64px;
+  min-width: 70px;
   text-align: center;
   font-family: var(--font-display);
-  font-size: 11px;
+  font-size: 13px;
   letter-spacing: 0.12em;
   color: var(--muted);
 }
@@ -612,6 +632,7 @@ kbd {
   .cover-title { font-size: clamp(30px, 9vw, 42px); }
   .cover-meta { gap: 14px 24px; }
   .theory-grid { grid-template-columns: 1fr; }
+  .theory-card:last-child { grid-column: auto; }
   .slide { padding: 20px; border-radius: 20px; }
   .controls { bottom: 12px; }
 }
