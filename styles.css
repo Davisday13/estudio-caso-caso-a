@@ -104,6 +104,7 @@ body {
   width: 100%;
   height: 100%;
   max-height: none;
+  position: relative;
   padding: clamp(18px, 2.2vw, 40px);
   border-radius: var(--radius);
   background: linear-gradient(160deg, rgba(255,255,255,0.055), rgba(255,255,255,0.02));
@@ -208,6 +209,22 @@ body {
   border: 3px solid rgba(255, 255, 255, 0.92);
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 6px rgba(255, 255, 255, 0.06);
   z-index: 2;
+}
+
+/* Small institutional seal on every content slide */
+.slide-logo {
+  position: absolute;
+  top: clamp(12px, 1.7vh, 22px);
+  right: clamp(14px, 1.6vw, 30px);
+  width: clamp(54px, 7vmin, 92px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  z-index: 3;
 }
 
 .cover-title {
@@ -434,11 +451,12 @@ kbd {
 /* Theory grid */
 .theory-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: clamp(12px, 1.2vw, 18px);
   align-content: start;
 }
 .theory-card {
+  grid-column: span 3;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -448,8 +466,8 @@ kbd {
   border: 1px solid var(--border);
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
-/* The seventh theory closes the second row so no cell is left empty */
-.theory-card:last-child { grid-column: span 2; }
+/* The last three theory cards share the row evenly, without an oversized card */
+.theory-card:nth-child(n+5) { grid-column: span 4; }
 .theory-card:hover {
   transform: translateY(-3px);
   border-color: rgba(244, 201, 93, 0.3);
@@ -663,6 +681,7 @@ kbd {
   .content-grid-3 { grid-template-columns: 1fr; }
   .content-grid-2 { grid-template-columns: 1fr; }
   .theory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .theory-card, .theory-card:nth-child(n+5) { grid-column: auto; }
   .conclusion-grid { grid-template-columns: 1fr; }
   .cover-orbit { opacity: 0.35; }
 }
