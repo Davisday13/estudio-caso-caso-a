@@ -195,6 +195,21 @@ body {
   box-shadow: 0 0 14px var(--teal);
 }
 
+/* Institutional seal on the cover */
+.brand-logo {
+  position: absolute;
+  top: clamp(20px, 3vh, 38px);
+  right: clamp(20px, 2.6vw, 44px);
+  width: clamp(88px, 15vmin, 168px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  border: 3px solid rgba(255, 255, 255, 0.92);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 6px rgba(255, 255, 255, 0.06);
+  z-index: 2;
+}
+
 .cover-title {
   margin: clamp(18px, 2.4vw, 30px) 0 16px;
   max-width: 1200px;
@@ -655,6 +670,7 @@ kbd {
 @media (max-width: 620px) {
   .cover-title { font-size: clamp(30px, 9vw, 42px); }
   .cover-meta { gap: 14px 24px; }
+  .brand-logo { position: static; width: 64px; margin-bottom: 14px; }
   .theory-grid { grid-template-columns: 1fr; }
   .theory-card:last-child { grid-column: auto; }
   .slide { padding: 20px; border-radius: 20px; }
