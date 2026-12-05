@@ -8,7 +8,7 @@ Presentación web para la sustentación del estudio de caso sobre el desarrollo 
 
 ## Contenido
 
-La presentación consta de 12 diapositivas:
+La presentación consta de 11 diapositivas:
 
 1. Portada
 2. Introducción y propósito
@@ -17,11 +17,10 @@ La presentación consta de 12 diapositivas:
 5. Dimensión cognitiva
 6. Dimensión afectiva
 7. Dimensión psicomotora
-8. Relación con teorías
-9. Registro integrador
-10. Conclusiones
-11. Recomendaciones
-12. Cierre
+8. Registro integrador
+9. Conclusiones
+10. Recomendaciones
+11. Cierre
 
 ## Navegación
 
@@ -59,6 +58,8 @@ https://<usuario>.github.io/<repositorio>/
 ├── index.html
 ├── styles.css
 ├── script.js
+├── assets/
+│   └── logo-oteima.png
 └── README.md
 ```
 

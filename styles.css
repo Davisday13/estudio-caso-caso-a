@@ -154,7 +154,6 @@ body {
 
 /* Make the content stretch to use the whole slide */
 .slide.is-active > .content-grid,
-.slide.is-active > .theory-grid,
 .slide.is-active > .conclusion-grid {
   flex: 1 1 auto;
   align-content: stretch;
@@ -448,45 +447,6 @@ kbd {
   border-top: 1px solid rgba(255,255,255,0.07);
 }
 
-/* Theory grid */
-.theory-grid {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: clamp(12px, 1.2vw, 18px);
-  align-content: start;
-}
-.theory-card {
-  grid-column: span 3;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: clamp(16px, 1.4vw, 24px);
-  border-radius: 16px;
-  background: var(--panel);
-  border: 1px solid var(--border);
-  transition: transform 0.25s ease, border-color 0.25s ease;
-}
-/* The last three theory cards share the row evenly, without an oversized card */
-.theory-card:nth-child(n+5) { grid-column: span 4; }
-.theory-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(244, 201, 93, 0.3);
-}
-.theory-card span {
-  display: block;
-  margin-bottom: 10px;
-  font-family: var(--font-display);
-  font-size: clamp(18px, 2.9vmin, 36px);
-  font-weight: 600;
-  color: var(--gold);
-}
-.theory-card p {
-  margin: 0;
-  font-size: clamp(17px, 2.6vmin, 32px);
-  line-height: 1.42;
-  color: var(--muted);
-}
-
 /* Table */
 .table-wrap {
   overflow-x: auto;
@@ -644,8 +604,6 @@ kbd {
   .card h3 { font-size: clamp(20px, 3.1vmin, 34px); }
   .card p { font-size: clamp(17px, 2.7vmin, 30px); }
   .card li { font-size: clamp(17px, 2.8vmin, 31px); }
-  .theory-card span { font-size: clamp(17px, 2.7vmin, 30px); }
-  .theory-card p { font-size: clamp(16px, 2.4vmin, 27px); }
   .summary-table { font-size: clamp(15px, 2.4vmin, 27px); }
   .summary-table th { font-size: clamp(12px, 1.9vmin, 22px); }
   .conclusion-item span { font-size: clamp(16px, 2.6vmin, 29px); }
@@ -680,8 +638,6 @@ kbd {
   }
   .content-grid-3 { grid-template-columns: 1fr; }
   .content-grid-2 { grid-template-columns: 1fr; }
-  .theory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .theory-card, .theory-card:nth-child(n+5) { grid-column: auto; }
   .conclusion-grid { grid-template-columns: 1fr; }
   .cover-orbit { opacity: 0.35; }
 }
@@ -690,8 +646,6 @@ kbd {
   .cover-title { font-size: clamp(30px, 9vw, 42px); }
   .cover-meta { gap: 14px 24px; }
   .brand-logo { position: static; width: 64px; margin-bottom: 14px; }
-  .theory-grid { grid-template-columns: 1fr; }
-  .theory-card:last-child { grid-column: auto; }
   .slide { padding: 20px; border-radius: 20px; }
   .controls { bottom: 12px; }
 }
@@ -720,7 +674,7 @@ kbd {
     color: #111;
   }
   .slide h2, .card h3, .cover-title, .slide-close blockquote { color: #111; }
-  .card, .theory-card, .conclusion-item { background: #f7f7f7; border-color: #ddd; }
-  .card p, .card li, .theory-card p, .conclusion-item p, .summary-table td { color: #333; }
-  .kicker, .theory-card span, .summary-table th { color: #0b6b5a; }
+  .card, .conclusion-item { background: #f7f7f7; border-color: #ddd; }
+  .card p, .card li, .conclusion-item p, .summary-table td { color: #333; }
+  .kicker, .summary-table th { color: #0b6b5a; }
 }
