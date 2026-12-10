@@ -154,7 +154,8 @@ body {
 
 /* Make the content stretch to use the whole slide */
 .slide.is-active > .content-grid,
-.slide.is-active > .conclusion-grid {
+.slide.is-active > .conclusion-grid,
+.slide.is-active > .refs-grid {
   flex: 1 1 auto;
   align-content: stretch;
 }
@@ -447,6 +448,33 @@ kbd {
   border-top: 1px solid rgba(255,255,255,0.07);
 }
 
+/* References */
+.refs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.2vw, 20px);
+}
+.ref-card {
+  display: flex;
+  align-items: center;
+  padding: clamp(14px, 1.5vw, 24px);
+  border-radius: 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+.ref-card p {
+  margin: 0;
+  padding-left: 1.4em;
+  text-indent: -1.4em;
+  font-size: clamp(15px, 2.45vmin, 31px);
+  line-height: 1.38;
+  color: #d7e4ef;
+}
+.ref-card em {
+  font-style: italic;
+  color: #f2f8fc;
+}
+
 /* Table */
 .table-wrap {
   overflow-x: auto;
@@ -638,6 +666,7 @@ kbd {
   }
   .content-grid-3 { grid-template-columns: 1fr; }
   .content-grid-2 { grid-template-columns: 1fr; }
+  .refs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .conclusion-grid { grid-template-columns: 1fr; }
   .cover-orbit { opacity: 0.35; }
 }
@@ -646,6 +675,7 @@ kbd {
   .cover-title { font-size: clamp(30px, 9vw, 42px); }
   .cover-meta { gap: 14px 24px; }
   .brand-logo { position: static; width: 64px; margin-bottom: 14px; }
+  .refs-grid { grid-template-columns: 1fr; }
   .slide { padding: 20px; border-radius: 20px; }
   .controls { bottom: 12px; }
 }

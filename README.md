@@ -4,11 +4,11 @@ Presentación web para la sustentación del estudio de caso sobre el desarrollo 
 
 **Curso:** Psicopedagogía  
 **Estudiante:** Davis Fernández  
-**Fecha:** 3 de diciembre de 2026
+**Fecha:** 10 de diciembre de 2026
 
 ## Contenido
 
-La presentación consta de 11 diapositivas:
+La presentación consta de 12 diapositivas:
 
 1. Portada
 2. Introducción y propósito
@@ -20,7 +20,8 @@ La presentación consta de 11 diapositivas:
 8. Registro integrador
 9. Conclusiones
 10. Recomendaciones
-11. Cierre
+11. Referencias en APA
+12. Cierre
 
 ## Navegación
 
