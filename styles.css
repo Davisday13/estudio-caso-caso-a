@@ -1068,6 +1068,52 @@ kbd {
   color: var(--muted);
 }
 
+/* Consentimiento informado */
+.consent-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(14px, 1.6vw, 26px);
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+.consent-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #f7f4ea;
+  border-radius: 14px;
+  padding: clamp(6px, 0.6vw, 12px);
+  border: 1px solid var(--border);
+}
+.consent-figure img {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  object-fit: contain;
+  object-position: top center;
+  border-radius: 6px;
+}
+.consent-figure figcaption {
+  margin-top: 8px;
+  font-size: clamp(10px, 1.4vmin, 16px);
+  color: rgba(10, 25, 35, 0.65);
+  text-align: center;
+}
+.consent-points {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 1.4vh, 18px);
+  min-height: 0;
+}
+.consent-points .card { flex: 1; justify-content: center; }
+.consent-points .card h3 {
+  font-size: clamp(19px, 2.7vmin, 32px);
+  margin-bottom: 8px;
+}
+.consent-points .card p { font-size: clamp(15px, 2.2vmin, 26px); }
+
 /* Short screens (laptops/projectors): keep the text big but safe from clipping */
 @media (max-height: 820px) {
   .card h3 { font-size: clamp(20px, 3.1vmin, 34px); }
