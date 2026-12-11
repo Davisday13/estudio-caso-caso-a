@@ -8,7 +8,7 @@ Presentación web para la sustentación del estudio de caso sobre el desarrollo 
 
 ## Contenido
 
-La presentación consta de 12 diapositivas:
+La presentación consta de 13 diapositivas:
 
 1. Portada
 2. Introducción y propósito
@@ -16,12 +16,13 @@ La presentación consta de 12 diapositivas:
 4. Presentación del caso
 5. Dimensión cognitiva
 6. Dimensión afectiva
-7. Dimensión psicomotora
-8. Registro integrador
-9. Conclusiones
-10. Recomendaciones
-11. Referencias en APA
-12. Cierre
+7. Autoobservación guiada
+8. Dimensión psicomotora
+9. Registro integrador
+10. Conclusiones
+11. Recomendaciones
+12. Referencias en APA
+13. Cierre
 
 ## Navegación
 
