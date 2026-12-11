@@ -898,6 +898,14 @@ kbd {
 .eval-table-psy th:nth-child(3) { width: 10%; }
 .eval-table-psy th:nth-child(5) { width: 41%; }
 
+/* Integrator record (guide: fortalezas, apoyos y evidencia) */
+.integrator-table { table-layout: fixed; font-size: clamp(12px, 1.95vmin, 24px); }
+.integrator-table th:nth-child(1) { width: 15%; }
+.integrator-table th:nth-child(2) { width: 24%; }
+.integrator-table th:nth-child(3) { width: 23%; }
+.integrator-table th:nth-child(4) { width: 38%; }
+.integrator-table td { padding: clamp(6px, 0.9vh, 14px) clamp(9px, 0.9vw, 16px); line-height: 1.3; vertical-align: middle; }
+
 /* Instruments: self-observation */
 .autoobs-table { font-size: clamp(13px, 2.1vmin, 26px); }
 .autoobs-table th {
