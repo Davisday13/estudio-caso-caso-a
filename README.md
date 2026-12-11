@@ -1,4 +1,4 @@
-# Estudio de caso · Caso A (seudónimo)
+# Estudio de caso · Elena (seudónimo)
 
 Presentación web para la sustentación del estudio de caso sobre el desarrollo cognitivo, afectivo y psicomotor de una adolescente.
 
@@ -75,4 +75,4 @@ https://<usuario>.github.io/<repositorio>/
 
 ## Nota de confidencialidad
 
-La persona estudiada se identifica únicamente con el código **“Caso A”**. No se incluyen nombres reales de la participante ni de terceros.
+La persona estudiada se identifica únicamente con el nombre **“Elena”**. No se incluyen nombres reales de la participante ni de terceros.

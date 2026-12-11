@@ -898,6 +898,28 @@ kbd {
 .eval-table-psy th:nth-child(3) { width: 10%; }
 .eval-table-psy th:nth-child(5) { width: 41%; }
 
+/* Instruments: self-observation */
+.autoobs-table { font-size: clamp(13px, 2.1vmin, 26px); }
+.autoobs-table th {
+  padding: clamp(8px, 1vh, 14px) clamp(10px, 1vw, 18px);
+  font-size: clamp(11px, 1.6vmin, 20px);
+}
+.autoobs-table td {
+  padding: clamp(6px, 0.9vh, 13px) clamp(10px, 1vw, 18px);
+  line-height: 1.3;
+}
+.autoobs-table th:not(:first-child),
+.autoobs-table td:not(:first-child) {
+  width: 9%;
+  text-align: center;
+}
+.autoobs-table td:first-child { width: 55%; }
+.autoobs-table td:not(:first-child) { font-weight: 700; }
+.autoobs-table .auto-mark {
+  color: var(--teal);
+  background: rgba(46, 230, 197, 0.1);
+}
+
 /* Instruments: short interview list */
 .qa-list {
   display: flex;
