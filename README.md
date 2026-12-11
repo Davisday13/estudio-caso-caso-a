@@ -8,28 +8,29 @@ Presentación web para la sustentación del estudio de caso sobre el desarrollo 
 
 ## Contenido
 
-La presentación consta de 20 diapositivas:
+La presentación consta de 21 diapositivas:
 
 1. Portada
 2. Introducción y propósito
 3. Metodología e instrumentos
 4. Presentación del caso
 5. Instrumento cognitivo · A: entrevista semiestructurada
-6. Instrumento cognitivo · B–C: observación breve y mini tarea
-7. Instrumento afectivo · A: entrevista semiestructurada
-8. Instrumento afectivo · B: autoobservación guiada
-9. Instrumento afectivo · C: observación afectiva
-10. Instrumento psicomotor · A: observación directa
-11. Instrumento psicomotor · B: lista de cotejo
-12. Instrumento psicomotor · C: entrevista breve
-13. Dimensión cognitiva
-14. Dimensión afectiva
-15. Dimensión psicomotora
-16. Registro integrador
-17. Conclusiones
-18. Recomendaciones
-19. Referencias en APA
-20. Cierre
+6. Instrumento cognitivo · B: observación durante la entrevista (Tabla 1)
+7. Instrumento cognitivo · C: mini tarea cognitiva
+8. Instrumento afectivo · A: entrevista semiestructurada
+9. Instrumento afectivo · B: autoobservación guiada (Tabla 2)
+10. Instrumento afectivo · C: observación afectiva (Tabla 3)
+11. Instrumento psicomotor · A: observación directa
+12. Instrumento psicomotor · B: lista de cotejo (Tabla 4)
+13. Instrumento psicomotor · C: entrevista breve
+14. Dimensión cognitiva
+15. Dimensión afectiva
+16. Dimensión psicomotora
+17. Registro integrador
+18. Conclusiones
+19. Recomendaciones
+20. Referencias en APA
+21. Cierre
 
 ## Navegación
 

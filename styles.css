@@ -751,6 +751,11 @@ kbd {
   color: var(--muted);
 }
 
+/* Cognitive mini task */
+.slide-task .card { justify-content: center; }
+.slide-task .card h3 { font-size: clamp(23px, 3.7vmin, 44px); }
+.slide-task .card p { font-size: clamp(19px, 3.1vmin, 38px); }
+
 /* Instruments: affective observation */
 .obs-grid {
   display: grid;
@@ -852,26 +857,46 @@ kbd {
   color: var(--muted);
 }
 
-/* Instruments: compact checklist table */
-.compact-table { font-size: clamp(13px, 1.9vmin, 24px); }
-.compact-table th {
-  padding: 9px 13px;
-  font-size: clamp(11px, 1.6vmin, 19px);
+/* Instruments: evaluation tables (Tabla 1, 3 y 4) */
+.eval-table {
+  table-layout: fixed;
+  font-size: clamp(12px, 2vmin, 25px);
 }
-.compact-table td {
-  padding: 9px 13px;
+.eval-table th {
+  padding: clamp(7px, 0.9vh, 13px) clamp(8px, 0.85vw, 15px);
+  font-size: clamp(10px, 1.55vmin, 19px);
+  letter-spacing: 0.06em;
+}
+.eval-table td {
+  padding: clamp(6px, 0.85vh, 13px) clamp(8px, 0.85vw, 15px);
   line-height: 1.3;
+  vertical-align: middle;
 }
-.compact-table td.val-ok {
+.eval-table th:nth-child(1) { width: 33%; }
+.eval-table th:nth-child(2) { width: 8%; text-align: center; }
+.eval-table th:nth-child(3) { width: 10%; text-align: center; }
+.eval-table th:nth-child(4) { width: 8%; text-align: center; }
+.eval-table th:nth-child(5) { width: 41%; }
+.eval-table td:nth-child(2),
+.eval-table td:nth-child(3),
+.eval-table td:nth-child(4) {
+  text-align: center;
+  font-weight: 700;
+}
+.eval-table td:nth-child(5) { color: var(--muted); }
+.eval-table .eval-mark {
   color: var(--teal);
-  font-weight: 600;
-  white-space: nowrap;
+  background: rgba(46, 230, 197, 0.1);
 }
-.compact-table td.val-mid {
+.eval-table .eval-mark-mid {
   color: var(--gold);
-  font-weight: 600;
-  white-space: nowrap;
+  background: rgba(244, 201, 93, 0.1);
 }
+.eval-table-psy th:nth-child(1) { width: 31%; }
+.eval-table-psy th:nth-child(2),
+.eval-table-psy th:nth-child(4) { width: 9%; }
+.eval-table-psy th:nth-child(3) { width: 10%; }
+.eval-table-psy th:nth-child(5) { width: 41%; }
 
 /* Instruments: short interview list */
 .qa-list {
